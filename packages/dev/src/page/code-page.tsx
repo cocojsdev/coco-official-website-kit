@@ -1,4 +1,4 @@
-import { page, route } from 'coco-mvc';
+import { page, route } from '@cocojs/mvc';
 import { Code, InlineCode } from 'coco-official-website-kit';
 
 @route("/code")
@@ -6,7 +6,7 @@ import { Code, InlineCode } from 'coco-official-website-kit';
 class CodePage {
 
   code = `
-import { view, reactive } from 'coco-mvc';
+import { view, reactive } from '@cocojs/mvc';
 
 @view()
 class Button () {

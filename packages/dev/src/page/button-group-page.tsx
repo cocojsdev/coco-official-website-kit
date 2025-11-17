@@ -1,4 +1,4 @@
-import { page, route } from 'coco-mvc';
+import { page, route } from '@cocojs/mvc';
 import { ButtonGroup } from "coco-official-website-kit";
 
 @route("/button-group")

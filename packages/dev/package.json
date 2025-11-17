@@ -6,7 +6,7 @@
     "dev": "coco app dev"
   },
   "devDependencies": {
-    "@cocojs/cli": "0.0.1-alpha202511021502",
+    "@cocojs/cli": "0.0.1-alpha202511172053",
     "@tailwindcss/cli": "^4.1.14",
     "@tailwindcss/postcss": "^4.1.14",
     "css-loader": "^7.1.2",
@@ -18,7 +18,7 @@
     "typescript": "5.3.3"
   },
   "dependencies": {
-    "coco-mvc": "0.0.1-alpha202510092123",
+    "@cocojs/mvc": "0.0.1-alpha202511172037",
     "coco-official-website-kit": "workspace:^",
     "prismjs": "^1.30.0"
   }

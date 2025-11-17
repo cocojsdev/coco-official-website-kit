@@ -1,6 +1,6 @@
 {
   "name": "coco-official-website-kit",
-  "version": "0.0.64",
+  "version": "0.0.65",
   "description": "官网的组件库，也用于演示组件库项目",
   "type": "module",
   "module": "dist/bundle.esm.js",
@@ -17,7 +17,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@cocojs/cli": "0.0.1-alpha202511021502",
+    "@cocojs/cli": "0.0.1-alpha202511172053",
+    "@cocojs/mvc": "0.0.1-alpha202511172037",
     "@tailwindcss/cli": "^4.1.14",
     "@tailwindcss/postcss": "^4.1.14",
     "tailwindcss": "^4.1.14",
@@ -25,7 +26,7 @@
     "typescript": "5.3.3"
   },
   "peerDependencies": {
-    "coco-mvc": "^0.0.1-alpha202510092123"
+    "@cocojs/mvc": "0.0.1-alpha202511172037"
   },
   "dependencies": {
     "prismjs": "^1.30.0"

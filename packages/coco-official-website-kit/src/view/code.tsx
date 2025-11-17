@@ -1,4 +1,4 @@
-import { view, ref } from 'coco-mvc';
+import { view, ref } from '@cocojs/mvc';
 import Prism from 'prismjs';
 import 'prismjs/themes/prism.min.css'
 
