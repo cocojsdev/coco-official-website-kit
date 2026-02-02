@@ -1,5 +1,5 @@
 import { page, route } from '@cocojs/mvc';
-import { Code, InlineCode } from 'coco-official-website-kit';
+import { Code, Cd } from 'coco-official-website-kit';
 
 @route("/code")
 @page()
@@ -29,7 +29,7 @@ class Button () {
   render() {
     return <div>
       <Code code={this.code}></Code>
-      <InlineCode>const i = 22;</InlineCode>
+      <Cd>const i = 22;</Cd>
     </div>
   }
 }

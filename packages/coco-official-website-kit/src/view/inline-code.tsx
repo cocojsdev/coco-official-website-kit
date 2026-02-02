@@ -1,7 +1,10 @@
+/**
+ * 内联代码
+ */
 import { view, ref } from '@cocojs/mvc';
 
 @view()
-class InlineCode {
+class Cd {
   props: {
     children: string;
   }
@@ -52,4 +55,4 @@ class InlineCode {
   }
 }
 
-export default InlineCode;
+export default Cd;
