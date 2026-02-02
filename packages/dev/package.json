@@ -6,7 +6,7 @@
     "dev": "coco app dev"
   },
   "devDependencies": {
-    "@cocojs/cli": ">=0.0.1-alpha.0",
+    "@cocojs/cli": "0.1.0-beta.24",
     "@tailwindcss/cli": "^4.1.14",
     "@tailwindcss/postcss": "^4.1.14",
     "css-loader": "^7.1.2",
@@ -14,12 +14,10 @@
     "postcss-loader": "^8.2.0",
     "style-loader": "^4.0.0",
     "tailwindcss": "^4.1.14",
-    "ts-patch": "3.1.2",
-    "typescript": "5.3.3"
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@cocojs/mvc": ">=0.0.1-alpha.0",
-    "coco-official-website-kit": "workspace:^",
-    "prismjs": "^1.30.0"
+    "@cocojs/mvc": "0.1.0-beta.9",
+    "coco-official-website-kit": "workspace:^"
   }
 }
