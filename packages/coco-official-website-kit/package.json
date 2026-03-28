@@ -17,14 +17,14 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@cocojs/cli": "0.1.0-beta.24",
-    "@cocojs/mvc": "0.1.0-beta.9",
+    "@cocojs/cli": "0.1.0-beta.25",
+    "@cocojs/mvc": "0.1.0-beta.13",
     "@tailwindcss/cli": "^4.1.14",
     "@tailwindcss/postcss": "^4.1.14",
     "tailwindcss": "^4.1.14",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@cocojs/mvc": "0.1.0-beta.9"
+    "@cocojs/mvc": "0.1.0-beta.13"
   }
 }
