@@ -38,7 +38,7 @@ class Carousel {
         return (
             <div className="relative w-full h-full overflow-hidden group">
                 {/* 轮播内容容器 */}
-                <div 
+                <div
                     className="flex h-full transition-transform duration-500 ease-in-out"
                     style={{ transform: `translateX(-${currentIndex * 100}%)` }}
                 >
@@ -81,7 +81,7 @@ class Carousel {
                                 key={index}
                                 onClick={() => this.goTo(index)}
                                 className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                                    index === currentIndex ? 'bg-white w-6' : 'bg-white/50 hover:bg-white/80'
+                                    index === currentIndex ? 'bg-primary w-6' : 'bg-primary/50 hover:bg-primary/80 hover:cursor-pointer'
                                 }`}
                             />
                         ))}
