@@ -1,4 +1,4 @@
-import {view, reactive} from 'coco-mvc';
+import {view, reactive} from '@cocojs/mvc';
 import Code from './code';
 import ButtonGroup from "./button-group";
 

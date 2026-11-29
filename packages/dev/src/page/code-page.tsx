@@ -1,12 +1,12 @@
-import { page, route } from 'coco-mvc';
-import { Code, InlineCode } from 'coco-official-website-kit';
+import { page, route } from '@cocojs/mvc';
+import { Code, Cd } from 'coco-official-website-kit';
 
 @route("/code")
 @page()
 class CodePage {
 
   code = `
-import { view, reactive } from 'coco-mvc';
+import { view, reactive } from '@cocojs/mvc';
 
 @view()
 class Button () {
@@ -29,7 +29,7 @@ class Button () {
   render() {
     return <div>
       <Code code={this.code}></Code>
-      <InlineCode>const i = 22;</InlineCode>
+      <Cd>const i = 22;</Cd>
     </div>
   }
 }

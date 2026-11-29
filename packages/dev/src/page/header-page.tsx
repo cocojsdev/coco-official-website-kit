@@ -1,4 +1,4 @@
-import { page, route } from 'coco-mvc';
+import { page, route } from '@cocojs/mvc';
 import { Header1, Header2, Header3 } from 'coco-official-website-kit';
 
 @route("/header")
