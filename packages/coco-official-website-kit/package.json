@@ -1,6 +1,6 @@
 {
   "name": "coco-official-website-kit",
-  "version": "0.0.70",
+  "version": "0.0.71",
   "description": "官网的工具库，也用于演示组件库项目",
   "type": "module",
   "module": "dist/index.esm.js",
